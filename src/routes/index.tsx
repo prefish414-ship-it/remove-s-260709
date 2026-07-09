@@ -8,8 +8,6 @@ import MovieDetails from '@/routes/pages/MovieDetails'
 //import NotFound from '@/routes/pages/NotFound'
 import Todos from '@/routes/pages/Todos'
 import { requiresAuth, guestOnly, fetchMovieDetails } from './loaders/' //뒤에 index 안써도 됨
-import { Loader } from '@/components/Loader'
-import { ErrorBoundary } from 'react-error-boundary'
 import { dynamic } from './dynamic'
 
 //const Home = lazy(() => import('./pages/Home'))
